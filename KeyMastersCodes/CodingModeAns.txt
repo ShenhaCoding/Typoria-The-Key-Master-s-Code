@@ -1,0 +1,30 @@
+11
+i
+sum
+sum
+5
+sum
+public static void main(String[] args)
+Greater
+int[]
+arr.length
+i++
+str
+result
+5
+result
+count
+count++
+End
+p.name
+p.age
+name
+class
+int i
+j
+3
+day
+4
+result
+2
+Program continues

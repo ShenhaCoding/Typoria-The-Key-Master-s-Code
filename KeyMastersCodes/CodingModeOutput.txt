@@ -1,0 +1,16 @@
+Sum: 36
+15
+Greater
+Done
+1 2 3 4 5
+Hello
+5
+8
+0 1 2 3 End
+Alice 
+25
+2 3 3 4 
+Wednesday
+24
+Error caught
+Program continues

@@ -1,0 +1,4 @@
+this.Back.addActionListener((var1) -> {
+         this.frame.dispose();
+         new MainPage();
+      });
